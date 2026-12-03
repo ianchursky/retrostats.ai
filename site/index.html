@@ -1,28 +1,147 @@
 <!doctype html>
-<html lang="en" data-phosphor="orange" data-fx="on">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="dark" />
-    <meta name="theme-color" content="#000000" />
-    <title>retrostats.ai</title>
-    <meta name="description" content="RetroStats.ai is analytics you can talk to. Ask your data a question in plain words and get a live chart, the query behind it and a board you can share." />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <script>
-      // Apply the saved phosphor before first paint so the tube never flashes orange.
-      try {
-        var c = JSON.parse(localStorage.getItem('phosphor.color') || '"orange"')
-        var f = JSON.parse(localStorage.getItem('phosphor.fx') || 'true')
-        document.documentElement.dataset.phosphor = c
-        document.documentElement.dataset.fx = f ? 'on' : 'off'
-      } catch (e) {}
-    </script>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>retrostats.ai: all-time lists from old media guides</title>
+  <meta name="description" content="Agent plugins that read a sports program's old media guides and newspaper clippings and answer with cited all-time records.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Ultra&family=Chivo:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="wordmark" href="#main" aria-label="retrostats.ai home">retrostats.ai</a>
+      <ul class="nav__links">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#plugin">The plugin</a></li>
+        <li><a href="#install">Install</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <h1>Old media guides, new all-time lists.</h1>
+          <p class="lead">Agent plugins that read a program’s archive and answer with cited records.</p>
+          <div class="actions">
+            <a class="btn" href="https://github.com/ianchursky/retrostats.ai">Clone the repo</a>
+            <a class="btn--line" href="#install">Read the install steps</a>
+          </div>
+        </div>
+
+        <figure class="hero__visual halftone">
+          <div class="well label">
+            <figcaption class="label__cap">The first plugin, as its label reads</figcaption>
+            <dl class="label__rows">
+              <div><dt>Program</dt><dd>Seattle University men’s soccer</dd></div>
+              <div><dt>Sources</dt><dd>Six Word files and one PDF</dd></div>
+              <div><dt>Checked against</dt><dd>goseattleu.com, the conference, the NCAA</dd></div>
+              <div><dt>Runs in</dt><dd>Codex, Claude Code, any plugin agent</dd></div>
+            </dl>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <div class="container">
+        <h2>From the archive to an answer</h2>
+        <ol class="steps">
+          <li>
+            <h3>Reads the archive</h3>
+            <p>Old media guides and newspaper clippings, as Word files and a PDF.</p>
+          </li>
+          <li>
+            <h3>Checks official sources</h3>
+            <p>Cross-checks goseattleu.com, the conference and the NCAA.</p>
+          </li>
+          <li>
+            <h3>Cites each number</h3>
+            <p>When a source can’t be reached, it says so instead of guessing.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="ask">
+      <div class="container ask__grid">
+        <div class="ask__head">
+          <h2>Ask it like a fan would</h2>
+          <p class="lead">Plain language, one season or a whole decade.</p>
+        </div>
+        <ul class="ruled questions">
+          <li>“Summarize the 1985 Seattle University men’s soccer season.”</li>
+          <li>“Who holds the Seattle U men’s soccer single-season goals record?”</li>
+          <li>“Compare Seattle U player stats across the 1990s.”</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="poster-sec">
+      <div class="container poster-sec__grid">
+        <p class="poster" aria-hidden="true">6</p>
+        <div>
+          <h2>Word files of history behind the first program</h2>
+          <p class="lead">Attach them, or the compiled PDF, for lookups with no internet at all.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="plugin" id="plugin">
+      <div class="container">
+        <h2>Every program is one folder</h2>
+        <table class="files">
+          <thead><tr><th scope="col">Path</th><th scope="col">What it holds</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><code>plugin.json</code></th><td>The plugin manifest</td></tr>
+            <tr><th scope="row"><code>.codex-plugin/plugin.json</code></th><td>The same manifest, in Codex format</td></tr>
+            <tr><th scope="row"><code>skills/&lt;skill&gt;/SKILL.md</code></th><td>The research instructions the agent follows</td></tr>
+            <tr><th scope="row"><code>assets/</code></th><td>Source documents and the program’s logo</td></tr>
+          </tbody>
+        </table>
+        <p class="plugin__more">New program? Copy the Seattle U folder and swap in your documents. <a href="https://github.com/ianchursky/retrostats.ai#adding-a-new-program">The full steps</a></p>
+      </div>
+    </section>
+
+    <section class="install halftone" id="install">
+      <div class="container install__grid">
+        <div>
+          <h2>Install it in three steps</h2>
+          <p class="lead">Then restart your agent.</p>
+        </div>
+        <ol class="install__steps">
+          <li>
+            <p>Clone the repo.</p>
+            <pre><code>git clone https://github.com/ianchursky/retrostats.ai.git</code></pre>
+          </li>
+          <li>
+            <p>Add the program’s folder to your agent. Codex reads <code>.codex-plugin/plugin.json</code>; other plugin agents read <code>plugin.json</code>.</p>
+          </li>
+          <li>
+            <p>Skill only? Copy <code>skills/seattle-soccer-research/</code> into <code>.claude/skills/</code> or <code>.agents/skills/</code>.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__statement">Every old season deserves a record book.</p>
+      <ul class="footer__links">
+        <li><a href="https://github.com/ianchursky/retrostats.ai">GitHub</a></li>
+        <li><a href="https://github.com/ianchursky/retrostats.ai#readme">Docs</a></li>
+        <li><a href="https://github.com/ianchursky/retrostats.ai/tree/main/plugins">Plugins</a></li>
+      </ul>
+      <p class="footer__legal">retrostats.ai, 2026</p>
+    </div>
+  </footer>
+</body>
 </html>
