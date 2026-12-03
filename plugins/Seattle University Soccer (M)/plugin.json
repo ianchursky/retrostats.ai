@@ -4,14 +4,14 @@
     "email": "ianchursky@gmail.com",
     "name": "Ian Chursky"
   },
-  "description": "Research Seattle University men's soccer history, seasons, results, players, and records using Retrostats.ai pages and verified public sources.",
+  "description": "Research Seattle University men's soccer history, seasons, results, players, and records using documents, images, and verified public sources.",
   "extensions": {
     "com.openai": {
       "interface": {
         "capabilities": [],
         "category": "Education & Research",
         "defaultPrompt": [
-          "Summarize a Seattle University men's soccer season using Retrostats.ai sources.",
+          "Summarize a Seattle University men's soccer season.",
           "Find Seattle U men's soccer schedule, results, and team records for a season.",
           "Compare Seattle U men's soccer player statistics across seasons."
         ],
