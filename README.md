@@ -1,17 +1,17 @@
 # retrostats.ai
 Custom plugins (formerly known as custom GPTs) to provide information and answer all questions about your about your company, organization, club, or program both current and past...
 
-# Seattle University Soccer (M) – Retrostats.ai
+## Seattle University Soccer (M) – Retrostats.ai
 
 A skills-only plugin for researching Seattle University men's soccer history, seasons, results, players, and records. It includes six historical source documents and follows a source order that checks those documents before consulting Retrostats.ai or official public sources.
 
-## Install in ChatGPT
+### Install in ChatGPT
 
 An eligible ChatGPT workspace owner or administrator can upload the ZIP in ChatGPT on the web from **Admin console → Plugins → Add → Upload plugin** when that option is available. Uploading does not automatically make the plugin available to every workspace member; the administrator controls access. This package has no connected apps or MCP server, so it does not require external account authorization.
 
 See OpenAI's current [plugin ZIP upload instructions](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) for eligibility and workspace details.
 
-## Package contents
+### Package contents
 
 - `plugin.json`: portable plugin metadata
 - `skills/seattle-soccer-research/SKILL.md`: research workflow
