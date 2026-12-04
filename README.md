@@ -1,3 +1,6 @@
+# retrostats.ai
+Custom plugins (formerly known as custom GPTs) to provide information and answer all questions about your about your company, organization, club, or program both current and past...
+
 # Seattle University Soccer (M) – Retrostats.ai
 
 A skills-only plugin for researching Seattle University men's soccer history, seasons, results, players, and records. It includes six historical source documents and follows a source order that checks those documents before consulting Retrostats.ai or official public sources.
