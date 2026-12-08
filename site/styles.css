@@ -104,13 +104,14 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 .install__steps li { counter-increment: inst; display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); column-gap: var(--space-md); }
 .install__steps li::before { content: counter(inst); grid-row: span 2; font: 400 var(--text-xl)/1.1 var(--font-display); color: var(--color-paper); }
 .install__steps p { max-width: 60ch; }
+.install__steps a { font: 400 var(--text-title) var(--text-display) }
 .install__steps code { color: var(--color-paper-3); }
 .install pre { margin: var(--space-sm) 0 0; padding: var(--space-md); overflow-x: auto; border: var(--rule-hair) solid var(--color-muted); border-radius: var(--radius-input); }
 .install pre:focus-visible { outline: 2px solid var(--color-paper); }
 
 /* footer: statement */
 .footer { padding-block: var(--section-gap-s) var(--space-2xl); border-top: var(--rule-bar) solid var(--color-ink); }
-.footer__statement { font: 400 var(--text-display-s)/1.08 var(--font-display); max-width: 18ch; text-wrap: balance; }
+.footer__statement { font: 400 24px var(--font-display); }
 .footer__links { display: flex; flex-wrap: wrap; gap: var(--space-xl); margin: var(--space-2xl) 0 var(--space-lg); padding: 0; list-style: none; }
 .footer__links a { font-weight: 500; }
 .footer__legal { font-size: var(--text-sm); color: var(--color-muted); }
