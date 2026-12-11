@@ -16,8 +16,8 @@
           "Compare Seattle U men's soccer player statistics across seasons."
         ],
         "developerName": "Ian Chursky",
-        "displayName": "Seattle University Soccer (M) - Retrostats.ai",
-        "longDescription": "Research Seattle University men's soccer team history, schedules and results, player statistics, records, and season summaries. Use accessible Retrostats.ai pages or links supplied by the user, and cite source pages with clear coverage limits.",
+        "displayName": "Seattle University Soccer (M) - retrostats.ai",
+        "longDescription": "Research Seattle University men's soccer team history, schedules and results, player statistics, records, and season summaries. Use accessible retrostats.ai pages or links supplied by the user, and cite source pages with clear coverage limits.",
         "shortDescription": "Explore Seattle U men's soccer",
         "logo": "./assets/seattleu-soccer.png",
         "composerIcon": "./assets/seattleu-soccer.png"
