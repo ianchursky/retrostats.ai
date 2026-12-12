@@ -1,5 +1,5 @@
 ---
-name: seattleu-soccer-m-research
+name: init
 description: Use for questions about Seattle University men's soccer history, schedules, match results, player statistics, records, and season summaries, especially when the user refers to retrostats.ai.
 ---
 

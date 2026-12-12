@@ -1,19 +1,19 @@
 # retrostats.ai
-Custom plugins (formerly known as custom GPTs) to provide information and answer all questions about your about your company, organization, club, or program both current and past...
+Custom agent skills plugins (formerly known as custom GPTs) to provide information and answer all questions about your about your company, school, church, club, program, or any other organization that matters to you both current and past...
 
-## Seattle University Soccer (M) – retrostats.ai
+## Seattle University Soccer (M)
 
-A skills-only plugin for researching Seattle University men's soccer history, seasons, results, players, and records. It includes six historical source documents and follows a source order that checks those documents before consulting retrostats.ai or official public sources.
+An agent skills plugin for researching Seattle University men's soccer history, seasons, results, players, and records. It includes six historical source documents and follows a source order that checks those documents before consulting official public sources online.
 
 ### Install in ChatGPT
 
-An eligible ChatGPT workspace owner or administrator can upload the ZIP in ChatGPT on the web from **Admin console → Plugins → Add → Upload plugin** when that option is available. Uploading does not automatically make the plugin available to every workspace member; the administrator controls access. This package has no connected apps or MCP server, so it does not require external account authorization.
+An eligible ChatGPT workspace owner or administrator can upload the ZIP in your ChatGPT application on the web from **Admin console → Plugins → Add → Upload plugin** when that option is available. Uploading does not automatically make the plugin available to every workspace member; the administrator controls access. This package has no connected apps or MCP server, so it does not require external account authorization.
 
 See OpenAI's current [plugin ZIP upload instructions](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) for eligibility and workspace details.
 
 ### Package contents
 
 - `plugin.json`: portable plugin metadata
-- `skills/seattle-soccer-research/SKILL.md`: research workflow
+- `skills/init/SKILL.md`: initializes workflow
 - `assets/Seattle_University_Mens_Soccer_History1.docx` through `History6.docx`: bundled historical sources
 - `assets/seattleu-soccer.png`: plugin icon
