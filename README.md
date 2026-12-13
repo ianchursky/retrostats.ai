@@ -15,5 +15,5 @@ See OpenAI's current [plugin ZIP upload instructions](https://help.openai.com/en
 
 - `plugin.json`: portable plugin metadata
 - `skills/init/SKILL.md`: initializes workflow
-- `assets/Seattle_University_Mens_Soccer_History1.docx` through `History6.docx`: bundled historical sources
+- `assets/Seattle_University_Mens_Soccer_all.txt: bundled historical sources from media guides in text format
 - `assets/seattleu-soccer.png`: plugin icon
