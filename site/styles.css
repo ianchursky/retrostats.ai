@@ -143,3 +143,8 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
   .files tr { display: grid; padding-block: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); }
   .files th, .files td { padding: 0; border: 0; }
 }
+
+/* plain pages */
+.page { padding-block: var(--section-gap-s); }
+.page h1 { margin-bottom: var(--space-lg); }
+.nav__links a[aria-current="page"] { background: var(--color-ink-2); }

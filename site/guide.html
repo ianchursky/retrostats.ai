@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guide: how to use retrostats.ai</title>
+  <meta name="description" content="How to use the retrostats.ai agent plugins.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Ultra&family=Chivo:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/x-icon" href="media/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="media/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="media/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="media/favicon-16x16.png">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="wordmark" href="index.html" aria-label="retrostats.ai home"><img src="media/favicon-32x32.png" /> <span>retrostats.ai</span></a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+        <svg class="nav__icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg class="nav__icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="index.html#how">How It Works</a></li>
+        <li><a href="index.html#install">Install</a></li>
+        <li><a href="guide.html" aria-current="page">Guide</a></li>
+        <li><a href="mailto:info@retrostats.ai">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page">
+      <div class="container">
+        <h1>How To Use...</h1>
+        <p class="lead">TBD...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__statement">Every past highlight (or lowlight) deserves a record book! Contact <a href="mailto:info@retrostats.ai">here</a> if you'd like to build your own retrostats.ai plugin for you or your organization...</p>
+      <ul class="footer__links">
+        <li><a href="https://github.com/ianchursky/retrostats.ai">GitHub</a></li>
+        <li><a href="https://github.com/ianchursky/retrostats.ai#readme">Docs</a></li>
+        <li><a href="https://github.com/ianchursky/retrostats.ai/tree/main/plugins">Plugins</a></li>
+      </ul>
+      <p class="footer__legal">retrostats.ai, 2026... A division of <a href="https://cornerkick.io" target="_blank">cornerkicK.io</a></p>
+    </div>
+  </footer>
+  <script>
+    document.documentElement.classList.add('js');
+    (() => {
+      const nav = document.querySelector('.nav'), btn = nav.querySelector('.nav__toggle');
+      const set = (open) => { nav.classList.toggle('is-open', open); btn.setAttribute('aria-expanded', open); };
+      btn.addEventListener('click', () => set(!nav.classList.contains('is-open')));
+      nav.querySelectorAll('.nav__links a').forEach((a) => a.addEventListener('click', () => set(false)));
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && nav.classList.contains('is-open')) { set(false); btn.focus(); } });
+    })();
+  </script>
+</body>
+</html>
