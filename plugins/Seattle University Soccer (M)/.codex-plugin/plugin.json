@@ -15,7 +15,7 @@
     "composerIcon": "./assets/seattleu-soccer.png"
   },
   "name": "seattle-university-soccer-m-retrostats-ai",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Research Seattle University men's soccer history, seasons, results, players, and records using retrostats.ai pages and verified public sources.",
   "author": {
     "name": "cornerkicK.io",
