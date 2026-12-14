@@ -20,7 +20,11 @@
   <header class="nav-wrap">
     <nav class="nav" aria-label="Main">
       <a class="wordmark" href="#main" aria-label="retrostats.ai home"><img src="media/favicon-32x32.png" /> <span>retrostats.ai</span></a>
-      <ul class="nav__links">
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+        <svg class="nav__icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg class="nav__icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <ul class="nav__links" id="nav-links">
         <li><a href="#how">How It Works</a></li>
         <li><a href="#install">Install</a></li>
         <li><a href="mailto:info@retrostats.ai">Contact</a></li>
@@ -137,5 +141,15 @@
       <p class="footer__legal">retrostats.ai, 2026... A division of <a href="https://cornerkick.io" target="_blank">cornerkicK.io</a></p>
     </div>
   </footer>
+  <script>
+    document.documentElement.classList.add('js');
+    (() => {
+      const nav = document.querySelector('.nav'), btn = nav.querySelector('.nav__toggle');
+      const set = (open) => { nav.classList.toggle('is-open', open); btn.setAttribute('aria-expanded', open); };
+      btn.addEventListener('click', () => set(!nav.classList.contains('is-open')));
+      nav.querySelectorAll('.nav__links a').forEach((a) => a.addEventListener('click', () => set(false)));
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && nav.classList.contains('is-open')) { set(false); btn.focus(); } });
+    })();
+  </script>
 </body>
 </html>

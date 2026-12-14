@@ -21,6 +21,11 @@
 .nav__links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--space-md); border-radius: var(--radius-pill); font-size: var(--text-sm); font-weight: 500; text-decoration: none; white-space: nowrap; transition: background-color var(--dur-short) var(--ease-out); }
 .nav__links a:hover { background: var(--color-ink-2); }
 .nav__links a:active { background: var(--color-muted); }
+.nav__toggle { display: none; align-items: center; justify-content: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: var(--radius-pill); background: transparent; color: inherit; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
+.nav__toggle:hover { background: var(--color-ink-2); }
+.nav__toggle:active { background: var(--color-muted); }
+.nav__toggle:focus-visible { outline: 2px solid var(--color-paper); outline-offset: 2px; }
+.nav__toggle[aria-expanded="true"] .nav__icon-open, .nav__toggle[aria-expanded="false"] .nav__icon-close { display: none; }
 .nav a:focus-visible { outline: 2px solid var(--color-paper); outline-offset: 2px; }
 
 /* controls */
@@ -126,7 +131,12 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 }
 @media (max-width: 40rem) {
   .nav { padding-left: var(--space-md); }
-  .nav__links li:not(:last-child) { display: none; }
+  .nav { flex-wrap: wrap; column-gap: var(--space-md); row-gap: 0; padding-right: var(--space-xs); }
+  .js .nav__toggle { display: inline-flex; }
+  .nav.is-open { border-radius: var(--space-lg); }
+  .nav__links { flex-basis: 100%; flex-direction: column; gap: 0; padding-bottom: var(--space-sm); }
+  .js .nav:not(.is-open) .nav__links { display: none; }
+  .nav__links a { display: flex; min-height: 48px; padding: 0 var(--space-md); border-radius: var(--radius-input); font-size: var(--text-md); border-top: var(--rule-hair) solid var(--color-ink-2); }
   .label { padding: var(--space-lg); }
   .label__rows > div { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); }
   .files thead { display: none; }
