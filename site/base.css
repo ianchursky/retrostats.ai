@@ -25,3 +25,7 @@ button, input, select, textarea { font: inherit; }
 @media (prefers-reduced-motion: reduce) { *:not(.keep-motion), *:not(.keep-motion)::before, *:not(.keep-motion)::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
 /* photographs: natural vib=25 sat=10 con=6 */
 [data-slot] > img { filter: saturate(1.1) contrast(1.06); }
+
+/* guide.html */
+.guide section { padding-top: 8ch; }
+.guide p { max-width: none; padding: 2ch 0; }
