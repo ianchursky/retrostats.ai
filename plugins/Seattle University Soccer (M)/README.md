@@ -6,6 +6,7 @@ This archive contains a research skill and reference material for Seattle Univer
 
 - `plugin.json` and `.codex-plugin/plugin.json`: plugin identity and interface metadata for compatible hosts.
 - `skills/init/SKILL.md`: research instructions, source standards, and answer patterns.
+- `skills/update/SKILL.md`: additions, removals, and corrections of data provided by users.
 - `assets/Seattle_University_Mens_Soccer_History_all.txt`: bundled historical reference.
 - `assets/20 Seattle University Mens Soccer Facts Slideshow (generated).pptx`: supplementary facts presentation.
 - `assets/`: plugin images.
