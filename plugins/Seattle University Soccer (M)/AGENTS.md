@@ -2,7 +2,7 @@
 
 ## Project Structure
 
-This repository packages a Seattle University men’s soccer research plugin. `plugin.json` defines its identity and interface metadata. `skills/init/SKILL.md` contains the research workflow and answer standards. `assets/Seattle_University_Mens_Soccer_History_all.txt` is the bundled historical reference; the `assets/` directory also holds the generated facts slideshow and plugin images. `memory/UPDATES.md` stores source corrections for future sessions. There is no separate application source or test directory.
+This repository packages a Seattle University men’s soccer research plugin. `plugin.json` defines its identity and interface metadata. `skills/init/SKILL.md` contains the research workflow and answer standards. `memory/Seattle_University_Mens_Soccer_History.md` is the bundled historical reference; `memory/UPDATES.md` stores source corrections for future sessions. There is no separate application source or test directory.
 
 ## Development and Validation
 

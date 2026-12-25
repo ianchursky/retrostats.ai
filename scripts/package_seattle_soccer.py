@@ -19,7 +19,7 @@ PLUGIN = ROOT / "plugins" / "Seattle University Soccer (M)"
 DESCRIPTION = ("Answers questions about Seattle University men's soccer history, results, "
                "players and records from bundled sources, and records user corrections.")
 # Files the instructions read, kept at the same relative paths inside the skill folder.
-REFERENCES = ["assets/Seattle_University_Mens_Soccer_History_all.txt", "memory/UPDATES.md"]
+REFERENCES = ["memory/Seattle_University_Mens_Soccer_History.md", "memory/UPDATES.md"]
 
 
 def body(skill):
