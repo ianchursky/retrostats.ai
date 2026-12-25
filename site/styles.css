@@ -119,7 +119,7 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 
 
 /* footer: statement */
-.footer { padding-block: var(--section-gap-s) var(--space-2xl); border-top: var(--rule-bar) solid var(--color-ink); }
+.footer { padding-block: var(--section-gap-s) var(--space-2xl); border-top: var(--rule-bar) solid var(--color-ink); background: var(--color-paper-2) }
 .footer__statement { font: 400 24px var(--font-display); }
 .footer__links { display: flex; flex-wrap: wrap; gap: var(--space-xl); margin: var(--space-2xl) 0 var(--space-lg); padding: 0; list-style: none; }
 .footer__links a { font-weight: 500; }
