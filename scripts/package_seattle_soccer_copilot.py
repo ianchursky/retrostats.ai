@@ -1,15 +1,22 @@
 """Package the Seattle University Soccer (M) plugin as a Microsoft 365 app package for Microsoft Copilot.
 
 Format: https://learn.microsoft.com/en-us/copilot/cowork/cowork-plugin-development
-Run: python scripts/package_copilot.py   (needs Pillow for the icons)
+Run: python scripts/package_seattle_soccer_copilot.py   (needs Pillow for the icons)
 """
 import io
+import importlib
 import json
 import re
 import uuid
 import zipfile
 
-from PIL import Image
+try:
+    Image = importlib.import_module("PIL.Image")
+except ImportError as exc:
+    raise SystemExit(
+        "Pillow is required to package this app. Install it with: "
+        "python -m pip install Pillow"
+    ) from exc
 
 from package_seattle_soccer import PLUGIN, REFERENCES, build_skill
 
