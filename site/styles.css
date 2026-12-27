@@ -96,9 +96,9 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 .plugin h2 { margin-bottom: var(--space-2xl); }
 .files { width: 100%; border-collapse: collapse; border-top: var(--rule-bar) solid var(--color-ink); }
 .files th, .files td { padding: var(--space-lg) var(--space-md) var(--space-lg) 0; text-align: left; vertical-align: baseline; border-bottom: var(--rule-hair) solid var(--color-rule); }
-.files thead th { font-size: var(--text-sm); font-weight: 500; color: var(--color-ink-2); white-space: nowrap; }
+.files thead th { font: 400 var(--text-title)/1.25 var(--font-display); font-size: var(--text-lg); white-space: nowrap; }
 .files tbody th { width: 40%; font-weight: 700; }
-.files tbody td { font: 400 var(--text-title)/1.25 var(--font-display); font-size: var(--text-md); }
+.files tbody td { font-size: var(--text-md); }
 .plugin__more { margin-top: var(--space-xl); color: var(--color-ink-2); max-width: 65ch; }
 
 /* install: the spot band, cream knocked out */
