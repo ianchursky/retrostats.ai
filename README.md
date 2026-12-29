@@ -5,7 +5,7 @@ Custom agent skills plugins (formerly known as custom GPTs) to provide informati
 
 An agent skills plugin for researching Seattle University men's soccer history, seasons, results, players, and records. It includes historical source documents and follows a source order that checks those documents before consulting official public sources online.
 
-###Download
+### Download
 
 Download the .zip package of the plugin below. Note that there is a different package for Microsoft Copilot as Copilot requires different file and folder structure and naming so choose that one if you are using Copilot. For all other AI platforms (ChatGPT, Claude, Gemini, Grok, etc.) use the generic one. 
 
